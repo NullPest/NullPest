@@ -7,5 +7,5 @@
 
 <p align="center">Pest fictkin and yumeshipper</p>
 
-<p align="center">F/os : Pest , Null , Wallter , Melanie , Bive. All selective (Dniuid)</p>
+<p align="center">F/os : Pest , Null , Wallter , Melanie , Bive.(All ns, Dniuid)</p>
 
